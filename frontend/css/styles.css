@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+}
+
+#chat {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.msg {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+.user {
+    background: #2563eb;
+    text-align: right;
+}
+
+.bot {
+    background: #1e293b;
+}
+
+.input-box {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #020617;
+    padding: 10px;
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background: red;
+    color: white;
+    border: none;
+}
